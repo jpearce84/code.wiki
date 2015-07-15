@@ -1,5 +1,3 @@
-Welcome to the code wiki!
-
 # Git Workflow
 ```
 git status
